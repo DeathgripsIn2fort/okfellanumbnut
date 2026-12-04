@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: sift-from-scratch-lab
+Version: 0.1.0
+Summary: A modular SIFT reimplementation and image-matching evaluation lab
+Requires-Python: >=3.9
+Requires-Dist: numpy>=1.23
+Requires-Dist: scipy>=1.9
+Requires-Dist: opencv-python>=4.7
+Requires-Dist: matplotlib>=3.6
+Requires-Dist: Flask>=3.0
+Requires-Dist: Pillow>=9.0
+Provides-Extra: test
+Requires-Dist: pytest>=7; extra == "test"
